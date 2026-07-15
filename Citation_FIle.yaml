@@ -1,0 +1,13 @@
+abstract: <p>This is the initial release of Primer Designing Tool V1.0</p>
+authors:
+- family-names: Kalindu Ariyawansha
+cff-version: 1.2.0
+date-released: '2026-07-15'
+doi: 10.5281/zenodo.21383355
+license:
+- mit
+message: If you use this software, please cite it using the metadata from this file.
+repository-code: https://github.com/kalinduariyawansha/Primer-Designing-Tool/tree/Primer_Designer
+title: 'kalinduariyawansha/Primer-Designing-Tool: Initial Release'
+type: software
+version: Primer_Designer
